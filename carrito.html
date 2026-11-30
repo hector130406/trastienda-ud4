@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>La Trastienda - Cesta</title>
+  <title>La Trastienda - Mi cesta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -14,22 +17,49 @@
   </header>
 
   <main>
-    <h1>Cesta de la compra</h1>
+    <h1>Mi cesta · 2 artículos</h1>
 
-    <section>
-      <h2>Artículos en tu cesta</h2>
-      <article class="card">
-        <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
-        <p>Eva García Sáenz de Urturi</p>
-        <p>20,90 €</p>
-        <button type="button" aria-label="Eliminar del carrito">🗑️</button>
-      </article>
-      <article class="card">
-        <h3><a href="detalle.html">La paciente silenciosa</a></h3>
-        <p>Alex Michaelides</p>
-        <p>19,90 €</p>
-        <button type="button" aria-label="Eliminar del carrito">🗑️</button>
-      </article>
+    <section aria-labelledby="titulo-articulos">
+      <h2 id="titulo-articulos">Artículos en tu cesta</h2>
+      <ul class="cart-list">
+        <li>
+          <article class="card">
+            <h3 class="card-title"><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
+            <p class="card-author">Eva García Sáenz de Urturi</p>
+            <p class="card-price">20,90 €</p>
+            <div class="qty">
+              <button type="button" aria-label="Quitar una unidad de El silencio de la ciudad blanca">−</button>
+              <output aria-label="Cantidad">1</output>
+              <button type="button" aria-label="Añadir una unidad de El silencio de la ciudad blanca">+</button>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h3 class="card-title"><a href="detalle.html">La paciente silenciosa</a></h3>
+            <p class="card-author">Alex Michaelides</p>
+            <p class="card-price">19,90 €</p>
+            <div class="qty">
+              <button type="button" aria-label="Quitar una unidad de La paciente silenciosa">−</button>
+              <output aria-label="Cantidad">1</output>
+              <button type="button" aria-label="Añadir una unidad de La paciente silenciosa">+</button>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section class="resumen" aria-labelledby="titulo-resumen">
+      <h2 id="titulo-resumen">Resumen del pedido</h2>
+      <dl>
+        <dt>Subtotal</dt>
+        <dd>40,80 €</dd>
+        <dt>Envío</dt>
+        <dd>Gratis</dd>
+        <dt class="total">Total</dt>
+        <dd class="total">40,80 €</dd>
+      </dl>
+      <button type="button" class="btn-primary">Tramitar pedido</button>
     </section>
   </main>
 
