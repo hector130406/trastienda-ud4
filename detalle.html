@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Trastienda - El silencio de la ciudad blanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Volver al inicio">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m12 19-7-7 7-7"></path>
+        <path d="M19 12H5"></path>
+      </svg>
+    </a>
+    <span class="header-brand">La Trastienda</span>
+  </header>
+
+  <main class="book-detail">
+    <div class="book-cover-wrap">
+      <span class="badge badge--featured">Más vendido</span>
+      <img class="card-cover" src="img/WhatsApp%20Image%202026-11-16%20at%2021.11.53.jpeg" alt="Portada de El silencio de la ciudad blanca">
+    </div>
+
+    <h1>El silencio de la ciudad blanca</h1>
+    <p class="book-author">Eva García Sáenz de Urturi</p>
+    <p class="book-price">20,90 €</p>
+    <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+    <section class="book-synopsis" aria-labelledby="titulo-sinopsis">
+      <h2 id="titulo-sinopsis">Sinopsis</h2>
+      <p>Veinte años después de que unos crímenes rituales conmocionaran Vitoria, dos cadáveres aparecen en la Catedral Vieja siguiendo exactamente el mismo patrón. El presunto culpable está a punto de salir de prisión tras cumplir condena, lo que obliga al inspector Unai López de Ayala a reabrir una investigación llena de secretos familiares y mitología vasca.</p>
+      <p>Ejemplar de segunda mano revisado página a página en nuestro taller: cubierta íntegra, lomo firme y sin subrayados.</p>
+    </section>
+
+    <section aria-labelledby="titulo-ficha">
+      <h2 id="titulo-ficha">Ficha técnica</h2>
+      <ul class="book-specs">
+        <li><strong>ISBN:</strong> 978-84-08-15416-7</li>
+        <li><strong>Páginas:</strong> 480</li>
+        <li><strong>Editorial:</strong> Planeta</li>
+        <li><strong>Encuadernación:</strong> Tapa blanda</li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+    <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+    <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+    <a href="carrito.html">Ir a la cesta</a>
+    <form method="dialog">
+      <button type="submit">Seguir comprando</button>
+    </form>
+  </dialog>
+</body>
+</html>
